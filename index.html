@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flash Marketers — Where Software Meets Education</title>
+    <meta name="description" content="Flash Marketers blends custom software creation with expert-led courses to create a unique breed of info products. Build. Learn. Launch.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Interactive Mesh Background -->
+    <canvas id="mesh-canvas" aria-hidden="true"></canvas>
+
+    <!-- Navigation -->
+    <nav class="nav-glass" id="main-nav">
+        <div class="nav-inner">
+            <a href="#" class="nav-brand" id="nav-brand">
+                <span class="brand-flash">⚡</span> Flash Marketers
+            </a>
+            <div class="nav-links">
+                <a href="#software" class="nav-link" id="nav-software">Software</a>
+                <a href="#courses" class="nav-link" id="nav-courses">Courses</a>
+                <a href="#blend" class="nav-link" id="nav-blend">The Blend</a>
+                <a href="#cta-section" class="btn-primary btn-sm" id="nav-cta">Get Started</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="#software" class="mobile-link">Software</a>
+        <a href="#courses" class="mobile-link">Courses</a>
+        <a href="#blend" class="mobile-link">The Blend</a>
+        <a href="#cta-section" class="btn-primary" style="margin-top: 1.5rem; text-align: center;">Get Started</a>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero">
+        <div class="hero-content">
+            <p class="hero-eyebrow">Software × Education</p>
+            <h1 class="hero-title">
+                We don't just teach.<br>
+                <span class="hero-highlight">We build.</span>
+            </h1>
+            <p class="hero-subtitle">
+                Flash Marketers fuses custom software creation with immersive courses — producing info products that aren't just consumed, they're <em>experienced</em>.
+            </p>
+            <div class="hero-actions">
+                <a href="#cta-section" class="btn-primary" id="hero-cta-primary">Explore Our Products</a>
+                <a href="#blend" class="btn-secondary" id="hero-cta-secondary">See the Blend</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <img src="hero_abstract.png" alt="Abstract digital flash symbol representing innovation" class="hero-image" loading="eager">
+        </div>
+    </header>
+
+    <!-- Pillar 1: Software Creation -->
+    <section class="section section-software" id="software">
+        <div class="section-inner asymmetric-left">
+            <div class="pillar-content">
+                <p class="section-label">Pillar One</p>
+                <h2 class="section-title">Software<br>Creation</h2>
+                <p class="section-body">
+                    We design and build real tools — dashboards, automations, micro-SaaS apps, and digital utilities. Every piece of software we create solves a real-world problem and becomes a living asset inside our ecosystem.
+                </p>
+                <div class="feature-pills">
+                    <span class="pill">Micro-SaaS</span>
+                    <span class="pill">Automations</span>
+                    <span class="pill">Dashboards</span>
+                    <span class="pill">Digital Tools</span>
+                </div>
+            </div>
+            <div class="pillar-visual">
+                <div class="floating-card card-code">
+                    <div class="code-dots"><span></span><span></span><span></span></div>
+                    <pre class="code-block"><code><span class="code-kw">const</span> product = <span class="code-fn">createSaaS</span>({
+  <span class="code-prop">name</span>: <span class="code-str">'FlashTool'</span>,
+  <span class="code-prop">type</span>: <span class="code-str">'automation'</span>,
+  <span class="code-prop">revenue</span>: <span class="code-str">'recurring'</span>
+});</code></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pillar 2: Courses & Info Products -->
+    <section class="section section-courses" id="courses">
+        <div class="section-inner asymmetric-right">
+            <div class="pillar-visual">
+                <div class="floating-card card-course">
+                    <div class="course-icon">📚</div>
+                    <div class="course-meta">
+                        <span class="course-tag">Featured Course</span>
+                        <h3 class="course-name">Build & Ship<br>Your First SaaS</h3>
+                        <div class="course-stats">
+                            <span>12 Modules</span>
+                            <span>·</span>
+                            <span>Live Builds</span>
+                            <span>·</span>
+                            <span>Real Revenue</span>
+                        </div>
+                    </div>
+                    <div class="course-progress-bar">
+                        <div class="course-progress-fill"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="pillar-content">
+                <p class="section-label">Pillar Two</p>
+                <h2 class="section-title">Courses &<br>Info Products</h2>
+                <p class="section-body">
+                    Our courses aren't just slide decks. They're hands-on journeys where you build alongside us. Every lesson is tied to a real software project — so when you finish, you don't just have knowledge, you have a product.
+                </p>
+                <div class="feature-pills">
+                    <span class="pill">Project-Based</span>
+                    <span class="pill">Video Walkthroughs</span>
+                    <span class="pill">Source Code</span>
+                    <span class="pill">Community</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Blend Section -->
+    <section class="section section-blend" id="blend">
+        <div class="blend-inner">
+            <p class="section-label center">The Secret Sauce</p>
+            <h2 class="section-title center">The Blend</h2>
+            <p class="blend-subtitle">
+                Most companies sell software <em>or</em> courses. We weave them together into a single, powerful info product.
+            </p>
+
+            <div class="blend-diagram">
+                <div class="blend-circle blend-circle-software">
+                    <span class="blend-circle-icon">⚙️</span>
+                    <span class="blend-circle-label">Software</span>
+                </div>
+                <div class="blend-intersection">
+                    <span class="blend-flash">⚡</span>
+                    <span class="blend-inter-label">The Flash<br>Method</span>
+                </div>
+                <div class="blend-circle blend-circle-courses">
+                    <span class="blend-circle-icon">🎓</span>
+                    <span class="blend-circle-label">Courses</span>
+                </div>
+            </div>
+
+            <div class="blend-points">
+                <div class="blend-point">
+                    <div class="blend-point-num">01</div>
+                    <h3 class="blend-point-title">Learn by Building</h3>
+                    <p class="blend-point-body">Every course teaches you to build real software from scratch.</p>
+                </div>
+                <div class="blend-point">
+                    <div class="blend-point-num">02</div>
+                    <h3 class="blend-point-title">Ship & Earn</h3>
+                    <p class="blend-point-body">Graduate with a live, revenue-ready product — not just a certificate.</p>
+                </div>
+                <div class="blend-point">
+                    <div class="blend-point-num">03</div>
+                    <h3 class="blend-point-title">Evolving Assets</h3>
+                    <p class="blend-point-body">Our software products keep improving, and so does your course access.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section section-cta" id="cta-section">
+        <div class="cta-inner">
+            <img src="software_courses_blend.png" alt="Software and courses visual blend" class="cta-image" loading="lazy">
+            <h2 class="cta-title">Ready to build<br>something real?</h2>
+            <p class="cta-body">
+                Join Flash Marketers and get access to our software tools, hands-on courses, and a community of builders who ship.
+            </p>
+            <a href="#" class="btn-primary btn-lg" id="cta-button">Join Flash Marketers</a>
+            <p class="cta-note">No credit card required · Instant access</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <span class="brand-flash">⚡</span> Flash Marketers
+            </div>
+            <p class="footer-tagline">Software × Education — A new breed of info products.</p>
+            <div class="footer-links">
+                <a href="#software">Software</a>
+                <a href="#courses">Courses</a>
+                <a href="#blend">The Blend</a>
+            </div>
+            <p class="footer-copy">&copy; 2026 Flash Marketers. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

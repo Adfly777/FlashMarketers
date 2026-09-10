@@ -51,6 +51,26 @@
     --shadow-float: 0 12px 32px rgba(56, 39, 76, 0.10);
 }
 
+.contact-details {
+    font-style: normal;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+.contact-details p + p {
+    margin-top: var(--sp-6);
+}
+
+.contact-details a {
+    color: var(--primary);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+}
+
+section[id] {
+    scroll-margin-top: 6rem;
+}
+
 /* --- Reset & Base --- */
 *, *::before, *::after {
     box-sizing: border-box;
